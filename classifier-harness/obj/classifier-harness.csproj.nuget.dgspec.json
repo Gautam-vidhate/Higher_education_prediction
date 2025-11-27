@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\admin\\Downloads\\S305_Higher Education Access Prediction (2)\\Higher Education Access Prediction\\Project\\classifier-harness\\classifier-harness.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\admin\\Downloads\\S305_Higher Education Access Prediction (2)\\Higher Education Access Prediction\\Project\\classifier-harness\\classifier-harness.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\admin\\Downloads\\S305_Higher Education Access Prediction (2)\\Higher Education Access Prediction\\Project\\classifier-harness\\classifier-harness.csproj",
+        "projectName": "classifier-harness",
+        "projectPath": "C:\\Users\\admin\\Downloads\\S305_Higher Education Access Prediction (2)\\Higher Education Access Prediction\\Project\\classifier-harness\\classifier-harness.csproj",
+        "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\admin\\Downloads\\S305_Higher Education Access Prediction (2)\\Higher Education Access Prediction\\Project\\classifier-harness\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
